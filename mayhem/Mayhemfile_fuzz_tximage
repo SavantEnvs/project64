@@ -1,0 +1,11 @@
+project: savantenvs/project64
+target: fuzz_tximage
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_tximage/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_tximage
+    libfuzzer: true
+    timeout: 5
