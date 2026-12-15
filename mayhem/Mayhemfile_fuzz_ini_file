@@ -1,0 +1,11 @@
+project: savantenvs/project64
+target: fuzz_ini_file
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ini_file/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ini_file
+    libfuzzer: true
+    timeout: 5
